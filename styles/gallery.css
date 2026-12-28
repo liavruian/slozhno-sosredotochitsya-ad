@@ -1,0 +1,13 @@
+.gallery{display:grid;gap:var(--space)}
+.gallery__title{font-size:inherit}
+.gallery__image{width:100%;height:100%;object-fit:cover}
+@media (min-width:768px){
+.gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:auto 26vw 31vw 43vw}
+.gallery__title{grid-column:1/-1}
+.gallery__image{min-height:0}
+.gallery__image_type_sunset{grid-area:2/1/3/3}
+.gallery__image_type_dessert{grid-area:2/3/4/4}
+.gallery__image_type_cassette{grid-area:3/1/5/2}
+.gallery__image_type_books{grid-area:3/2/4/3}
+.gallery__image_type_street{grid-area:4/2/5/4}
+}

@@ -1,0 +1,4 @@
+.footer{display:grid;place-items:center;height:100vh;min-height:668px;padding:var(--space)}
+.footer__title{text-shadow:2px 2px 0 var(--accent-color)}
+@media (min-width:768px){.footer{min-height:1024px}}
+@media (min-width:1024px){.footer{min-height:768px}}
