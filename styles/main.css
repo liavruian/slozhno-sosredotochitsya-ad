@@ -13,6 +13,7 @@
 .content{gap:80px; padding-block:60px}
 .section{grid-template-columns:1fr 2fr;align-items:start}
 .section__content{grid-column:2/-1}
+.section_type_factors .section__content{grid-column:1/-1}
 }
 @media (min-width:1024px){
 .section{grid-template-columns:repeat(3,1fr)}

@@ -1,7 +1,6 @@
-
 .page{font-family:var(--font-main);font-size:var(--text-size);line-height:1.3;color:var(--text-color);background:var(--bg-color) var(--bg-image) center/cover fixed}
 .title-decor{background:var(--accent-color);color:var(--decor-text-color)}
 .decorated-zone{position:relative}
-.decorated-zone::before,.decorated-zone::after{content:"";position:absolute;width:24px;height:24px;border:0 solid var(--text-color);pointer-events:none}
+.decorated-zone::before,.decorated-zone::after{content:"";position:absolute;width:24px;height:24px;border:0 solid var(--ui-color);pointer-events:none}
 .decorated-zone::before{top:var(--space);right:var(--space);border-width:1px 1px 0 0}
 .decorated-zone::after{bottom:var(--space);left:var(--space);border-width:0 0 1px 1px}

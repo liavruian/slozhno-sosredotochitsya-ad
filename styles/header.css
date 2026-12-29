@@ -8,17 +8,18 @@
 .header__rec{display:var(--rec-display);position:absolute;top:10px; right:calc(var(--space) + 14px); color:var(--accent-color)}
 .header__rec::after{content:"";display:inline-block;width:10px;height:10px;margin-left:6px;border-radius:50%;background:#f00}
 .header__title,.footer__title{font-size:clamp(7.25rem,7.0115rem + 1.0178vw,7.5rem);line-height:.8;color:var(--title-color)}
-.header__title{align-self:center;text-shadow:4px 4px 0 var(--accent-color)}
+.header__title{align-self:center;text-shadow:4px 4px 0 var(--shadow-color,var(--accent-color))}
 .header__subtitle{font-weight:700}
 @media (min-width:768px){
-.header{min-height:1024px;padding:190px var(--space) 160px}
+.header{min-height:1024px;padding:190px var(--space) 183px}
 .header__title,.footer__title{font-size:clamp(7.5rem,.5625rem + 14.4531vw,9.8125rem)}
 .header__title{margin-left:calc(-1 * var(--space));white-space:nowrap}
-.header__subtitle{justify-self:end;width:calc(50% - 10px)}
+.header__subtitle{justify-self:end;width:50%}
 }
 @media (min-width:1024px){
 .header{min-height:768px;padding:var(--space) var(--space) 135px}
 .header__title{margin-top:122px}
+.header__rec{top:18px}
 .header__theme-menu{justify-self:center}
 .header__theme-menu-list{flex-direction:row;gap:16px}
 }

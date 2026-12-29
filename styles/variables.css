@@ -1,13 +1,13 @@
-
-:root{--bg-color:#000633;
+:root{--bg-color:#000028;
   --bg-image:url("../images/cover-image-dark.png");
-  --text-color:#f7eaf4;
+  --text-color:#f1b2ce;
   --accent-color:#ff0070;
-  --title-color:#ffd1e8;
-  --decor-text-color:#fff;
+  --title-color:#db00ff;
+  --decor-text-color:#000028;
   --rec-display:block;
+  --ui-color:var(--accent-color);
   --font-main:"IBM Plex mono",ui-monospace,monospace;
-  --text-size:14px;
+  --text-size:18px;
   --space:10px;
   --gap:20px;}
 @media (min-width:768px){:root{--space:20px}}
