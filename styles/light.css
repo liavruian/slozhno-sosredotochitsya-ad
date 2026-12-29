@@ -1,20 +1,21 @@
-/* Переменные для принудительного переключения темы */
-
 :root.theme-light{color-scheme:light;
-  --bg-color:#ffeef8;
+  --bg-color:#fff1f7;
   --bg-image:url("../images/cover-image-light.png");
-  --text-color:#2f2230;
+  --text-color:#353430;
   --accent-color:#ff8dcb;
   --title-color:#ffc2e5;
-  --decor-text-color:#1d141c;
-  --rec-display:none;}
+  --decor-text-color:#353430;
+  --rec-display:none;
+  --ui-color:#353430;}
 
 @media (prefers-color-scheme:light){
-:root{--bg-color:#ffeef8;
+:root{--bg-color:#fff1f7;
   --bg-image:url("../images/cover-image-light.png");
-  --text-color:#2f2230;
+  --text-color:#353430;
   --accent-color:#ff8dcb;
   --title-color:#ffc2e5;
-  --decor-text-color:#1d141c;
-  --rec-display:none;}
+  --decor-text-color:#353430;
+  --rec-display:none;
+  --ui-color:#353430;}
 }
+
