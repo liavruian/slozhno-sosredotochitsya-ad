@@ -1,13 +1,37 @@
-:root{--bg-color:#000028;
-  --bg-image:url("../images/cover-image-dark.png");
-  --text-color:#f1b2ce;
-  --accent-color:#ff0070;
-  --title-color:#db00ff;
-  --decor-text-color:#000028;
-  --rec-display:block;
-  --ui-color:var(--accent-color);
-  --font-main:"IBM Plex mono",ui-monospace,monospace;
-  --text-size:18px;
-  --space:10px;
-  --gap:20px;}
-@media (min-width:768px){:root{--space:20px}}
+:root {
+  --main-font: 'IBM Plex mono', monospace;
+  --text-size: 18px;
+  --line-height: 1.3;
+  --page-padding: 10px;
+  --section-gap: 50px;
+  --content-margin: 40px;
+  --card-gap: 20px;
+  --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+
+  --color-scheme: dark;
+  --bg-color: #000028;
+  --bg-image: url(../images/cover-image-dark.png);
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --decor-color: #ff0070;
+  --heading-color: #ff0070;
+  --decor-text-color: #000028;
+  --hover-color: rgb(255 0 112 / 0.4);
+  --rec-display: inline-flex;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --section-gap: 80px;
+    --content-margin: 60px;
+    --title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
+
+@media (width < 375px) {
+  :root {
+    --title-size: min(7.25rem, 30vw);
+  }
+}

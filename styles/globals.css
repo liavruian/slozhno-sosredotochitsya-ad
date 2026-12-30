@@ -1,3 +1,4 @@
+
 *,
 *::before,
 *::after {
@@ -5,7 +6,7 @@
 }
 
 body {
-  min-inline-size: 375px;
+  min-inline-size: 320px;
   max-inline-size: 1440px;
   margin: 0 auto;
 }
@@ -37,9 +38,4 @@ a {
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
-}
-
-img {
-  display: block;
-  max-width: 100%;
 }
