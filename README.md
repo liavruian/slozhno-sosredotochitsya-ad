@@ -1,1 +1,1 @@
-github.com/liavruian/slozhno-sosredotochitsya-ad
+https://github.com/liavruian/slozhno-sosredotochitsya-ad.git
